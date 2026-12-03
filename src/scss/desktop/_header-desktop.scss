@@ -1,0 +1,337 @@
+.header-slider {
+    height: 700px;
+
+    header {
+        min-height: 80px;
+        .menu-mobile {
+            display: none;
+        }
+
+        .left {
+            gap: 1rem;
+            width: 40%;
+            min-height: 80px;
+            padding-left: 1rem;
+            box-sizing: border-box;
+            .kharid{
+                width: 60px;
+                height: 45px;
+                background-color: #0c9349;
+                border-radius: 10px;
+                display: flex !important;
+                justify-content: center;
+                align-items: center;
+                gap: 8px;
+                font-size: 12px;
+                &:hover{
+                     background-color: rgb(12, 130, 73);
+
+                }
+                svg{
+                    width: 18px;
+                    fill: white;
+
+                }
+            }
+
+            a {
+
+                width: 85px;
+                height: 45px;
+
+                &.vorood {
+
+                    a {
+                        color: white;
+                        font-family: iranyekan;
+                    }
+                }
+
+            }
+
+
+        }
+
+        .right {
+            width: 60%;
+            height: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+            padding-right: 60px;
+            display: flex;
+
+            ul {
+                display: flex;
+                flex-flow: row nowrap;
+                gap: 10px;
+                list-style: none;
+                align-items: center;
+
+
+                li {
+                    width: fit-content;
+                    padding: 5px;
+                    box-sizing: border-box;
+                    border-radius: 8px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    a {
+                        text-decoration: none;
+                        color: white;
+                        font-family: iranyekan;
+                        font-size: 13px;
+
+
+
+                        svg {
+                            width: clamp(15px, 1.3vw, 22px);
+                            height: auto;
+
+
+                        }
+
+                    }
+
+                    &.list-madrese {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 5px;
+                        
+
+                        svg {
+                            width: 15px;
+                        }
+                    }
+
+                    &.list-koodak {
+
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 5px;
+
+                        svg {
+                            width: 20px;
+                        }
+                    }
+
+                    &.list-search {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 5px;
+
+                        svg {
+                            width: 15px;
+                            fill: white;
+                            color: white;
+                        }
+                    }
+
+                    &.list-border {
+                        border: 2px solid white;
+                    }
+
+                    &.submenu {
+                        position: relative;
+                        overflow: hidden;
+                        transition: 500ms;
+
+                        &:hover {
+                            overflow: visible;
+                        }
+
+                        .submenu-ul {
+                            display: grid;
+                            grid-template-columns: repeat(2, 1fr);
+                            position: absolute;
+                            top: 100%;
+                            right: 0;
+                            background-color: #2b2b2b;
+                            width: 250px;
+                            height: fit-content;
+                            display: flex wrap;
+                            flex-flow: column nowrap;
+                            border-radius: 10px;
+                            padding: 15px 8px;
+                            box-sizing: border-box;
+
+                            .submenu-list {
+                                transition: 500ms;
+                                padding: 5px 20px;
+                                box-sizing: border-box;
+
+                                a {
+                                    font-family: iranyekan;
+                                }
+
+                                &:hover {
+                                    background-color: #444;
+                                }
+
+                            }
+                        }
+
+                    }
+
+
+                    &:hover {
+                        background-color: #2b2b2b4b;
+
+                        &.list-border {
+                            border: unset;
+                        }
+
+                    }
+
+
+                }
+
+            }
+        }
+
+        .logo-filimo {
+            width: 15%;
+            min-height: 80px;
+            padding: 5px;
+            box-sizing: border-box;
+            margin-right: 0px;
+            order: unset;
+        }
+    }
+}
+
+.swiper.header-swiper {
+    &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 30%;
+        background: linear-gradient(to bottom, transparent, #151515);
+        pointer-events: none;
+        z-index: 10;
+    }
+    .swiper-slide {
+        .slider-container {
+            .logo-header {
+                top: 35%;
+                right: 5%;
+                width: 20%;
+                display: flex;
+                padding: 10px;
+                box-sizing: border-box;
+                left: unset;
+                transform: unset;
+                .logo {
+                    justify-content: end;
+
+                    img {
+                        width: 70%;
+                    }
+                }
+
+                .ekhtesasi {
+                    height: 50px;
+                    justify-content: end;
+                    font-size: clamp(12px, 1.2vw, 14px);
+                    svg{
+                        width: 10%;
+                    }
+
+                }
+
+                .button {
+                    margin-top: 30px;
+                    justify-content: end;
+                }
+
+                .button-slide2 {
+                    height: clamp(40px, 4.4vh, 53px);
+                    margin-bottom: 20px;
+
+                    .a-slide2 {
+                        width: 95%;
+                        height: 50px;
+                    }
+
+                }
+            }
+
+            .button-slide3 {
+                height: 53px;
+
+                a {
+
+                    height: 50px;
+                    width: 170px;
+                    height: 50px;
+                    border-radius: 5px;
+
+                    svg {
+                        width: 20px !important;
+                    }
+                }
+            }
+
+            .text {
+                justify-content: start;
+                font-size: clamp(14px, 1.3vw, 16px);
+                text-wrap: nowrap;
+                p {
+                    font-size: clamp(14px, 1.3vw, 16px);
+                    color: white;
+                    font-family: iranyekan;
+                    text-wrap: nowrap;
+                    white-space: nowrap;
+                    direction: rtl;
+
+                }
+            }
+        }
+    }
+}
+
+.swiper-pagination{
+    display: none;
+}
+
+.swiper-button-next.header-button-nex,
+.swiper-button-prev.header-button-prev {
+    top: 84% !important;
+    margin-top: 0;
+    transform: translateY(-50%) !important;
+    background-color: #2b2b2b88;
+    width: clamp(36px, 3.2vw, 48px);
+    height: clamp(36px, 3.2vw, 48px);
+    border-radius: 50%;
+    z-index: 30 !important;
+    cursor: pointer;
+    transition: 500ms;
+    
+
+    &:hover {
+        background-color: rgba(211, 211, 211, 0.589) !important;
+    }
+
+    svg {
+        color: white;
+        width: 10px;
+        font-weight: bold;
+    }
+}
+
+.swiper-button-next.header-button-nex {
+    left: clamp(45px, 5.5vw, 80px) !important;
+    right: auto !important;
+    z-index: 999 !important;
+}
+
+.swiper-button-prev.header-button-prev {
+    right: auto !important;
+    left: calc(clamp(45px, 5.5vw, 80px)  + clamp(36px, 3.2vw, 48px) + 8px)!important;
+}

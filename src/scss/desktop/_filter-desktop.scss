@@ -1,0 +1,58 @@
+
+.filter {
+    height: 100px;
+    overflow: visible;
+    padding-top: 0;
+    .mobile-header {
+        display: none;
+        .head-container {
+          .svg-mob {
+              width: 50%;
+          }
+        }
+    }
+
+    .options {
+        opacity: 1;
+        padding-top: 10px;
+        box-sizing: border-box;
+        .option-container {
+            justify-content: center;
+            align-items: center;
+            flex-flow: row nowrap;
+            height: 70px;
+            border-radius: 15px;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            .child {
+                width: 11%;
+                height: 43px;
+                border: 1px solid rgba(211, 211, 211, 0.24);
+                overflow: hidden;
+                &:hover{
+                    border:1px solid lightgray;
+                    overflow: visible;
+                }
+                &.open-sub .submnu-filter {
+                    opacity: 1;
+                }
+
+                &:last-child {
+                    height: 43px;
+                    border: unset;
+                    width: 13%;
+                    .text {
+                        display: flex;
+                        justify-content: center;
+                        p {
+                            color: #272727;
+                            font-size: 13px;
+                            font-weight: bold;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

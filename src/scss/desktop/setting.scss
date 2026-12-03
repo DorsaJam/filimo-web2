@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@keyframes headerBG{
+    from{
+        background-color: transparent;
+    }
+    to{
+        background-color: #151515;
+    }
+}
+
+@font-face{
+    font-family: iranyekan;
+    src: url(/public/fonts/IRANYekanWeb-Medium.eot),
+        url(/public/fonts/IRANYekanWeb-Medium.ttf),
+        url(/public/fonts/IRANYekanWeb-Medium.woff),
+        url(/public/fonts/IRANYekanWeb-Medium.woff2),
+
+}

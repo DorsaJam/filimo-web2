@@ -1,0 +1,12 @@
+
+.swiper-button-next,
+.swiper-button-prev {
+    display: flex !important;
+    background-color: #4d5558b0;
+    border-radius: 50%;
+
+    svg {
+        color: white;
+        width: 10PX;
+    }
+}

@@ -1,0 +1,206 @@
+.filter {
+    width: 100%;
+    height: 80px;
+    background-color: #151515;
+    overflow: hidden;
+    transition: 500ms;
+
+    padding-top:15px;
+    box-sizing: border-box;
+    .mobile-header {
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 50px;
+        .head-container {
+            background-color: #303030;
+            width: 90%;
+            height: 100%;
+            border-radius: 10px;
+            display: flex;
+            padding: 0px 10px;
+            box-sizing: border-box;
+            transition: 500ms;
+
+            .text-mob {
+                width: 95%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+
+                p {
+                    font-family: iranyekan;
+                    color: white;
+                    font-size: 14px;
+
+                }
+            }
+
+            .svg-mob {
+                width: fit-content;
+                height: 100%;
+                display: flex;
+                justify-content: end;
+
+
+                svg {
+                    width: 25px;
+                    fill: white;
+                }
+            }
+        }
+    }
+
+    .options {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        height: 300px;
+        opacity: 0;
+        transition: 500ms;
+        width: 100%;
+
+        .option-container {
+            padding: 10px;
+            box-sizing: border-box;
+            display: flex;
+            flex-flow: column wrap;
+            gap: 15px;
+            width: 90%;
+            height: 100%;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            background-color: #272727;
+
+            .child {
+                width: 48%;
+                height: 40px;
+                background-color: #272727;
+                display: flex;
+                padding: 0px 10px;
+                box-sizing: border-box;
+                border-radius: 8px;
+                position: relative;
+                border: 1px solid rgba(211, 211, 211, 0.425);
+
+                &:hover {
+                    border: 1px solid lightgray;
+                }
+
+                &.open-sub .submnu-filter {
+                    opacity: 1;
+                }
+
+                &:last-child {
+                    height: 50px;
+                    background-color: #5d5d5d;
+
+                    .text {
+                        width: 100%;
+                        justify-content: start;
+
+                        p {
+                            color: white;
+                            font-family: iranyekan;
+                            font-size: 14px;
+
+                        }
+                    }
+
+                    .svg {
+                        display: none;
+                    }
+                }
+
+                .text {
+                    display: flex;
+                    align-items: center;
+                    width: 50%;
+                    height: 100%;
+                    white-space: nowrap;
+
+                    p {
+                        font-family: iranyekan;
+                        font-size: 12px;
+                        color: white;
+
+                    }
+
+                }
+
+                .svg {
+                    width: 50%;
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: end;
+
+                    svg {
+                        width: 20px;
+                        fill: white;
+                    }
+
+                }
+
+                .submnu-filter {
+                    width: fit-content;
+                    min-width: 200px;
+                    height: 200px;
+                    background-color: #303030;
+                    position: absolute;
+                    top: 100%;
+                    right: 0;
+                    border-radius: 10px;
+                    opacity: 0;
+                    transition: 500ms;
+                    z-index: 2;
+
+                    ul {
+                        width: 100%;
+                        height: 100%;
+                        padding: 10px;
+                        box-sizing: border-box;
+                        list-style: none;
+                        display: flex;
+                        flex-flow: column wrap;
+
+                        li {
+                            width: fit-content;
+                            padding: 5px 20px;
+                            box-sizing: border-box;
+                            border-radius: 5px;
+
+                            a {
+                                text-decoration: none;
+                                color: white;
+                                font-family: iranyekan;
+                                font-size: 12px;
+                            }
+
+                            &:hover {
+                                background-color: #5d5d5d;
+                            }
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.filter.open .options {
+    opacity: 1;
+}
+
+.filter.open {
+    overflow: visible;
+    height: 370px;
+}
+
+.filter.open .head-container {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}

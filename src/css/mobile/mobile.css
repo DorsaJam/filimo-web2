@@ -1,0 +1,1173 @@
+.header-slider {
+  width: 100%;
+  height: 600px;
+  position: relative;
+}
+.header-slider header {
+  width: 100%;
+  min-height: 64px;
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 x;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  animation: headerBG linear both;
+  animation-timeline: scroll();
+  animation-range: 0px 100px;
+}
+.header-slider header .menu-mobile {
+  width: fit-content;
+  height: 100%;
+  position: relative;
+  padding-right: 16px;
+}
+.header-slider header .menu-mobile .list {
+  padding: 10px 20px;
+  box-sizing: border-box;
+  width: 250px;
+  height: fit-content;
+  background-color: #2b2b2b;
+  position: absolute;
+  top: 100%;
+  right: -250px;
+  box-shadow: 10px 10px 25px #444;
+  border-radius: 10px;
+  transition: 500ms;
+}
+.header-slider header .menu-mobile .list ul {
+  display: grid;
+  grid-template-columns: repeat(2, 90px);
+  gap: 7px;
+  list-style: none;
+}
+.header-slider header .menu-mobile .list ul li {
+  width: fit-content;
+  padding: 5px 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  transition: 500ms;
+  display: flex;
+  align-items: start;
+  justify-content: end;
+  white-space: nowrap;
+}
+.header-slider header .menu-mobile .list ul li:hover {
+  background-color: #444;
+}
+.header-slider header .menu-mobile .list ul li a {
+  font-family: iranyekan;
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+}
+.header-slider header .menu-mobile .list ul li.li-label {
+  display: block;
+  color: white;
+  font-size: 18px;
+  background-color: #444;
+  grid-column: 1/-1;
+  border-radius: 5px;
+}
+.header-slider header .menu-mobile .show-btn {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  background-color: rgba(43, 43, 43, 0.4392156863);
+}
+.header-slider header .menu-mobile .show-btn .child {
+  height: 3px;
+  width: 70%;
+  background-color: rgba(255, 255, 255, 0.541);
+  border-radius: 2px;
+}
+.header-slider header .left {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: end;
+  align-items: center;
+  width: auto;
+  min-height: 64px;
+  order: 2;
+  margin-inline-start: auto;
+  gap: 0.5rem;
+}
+.header-slider header .left a {
+  text-decoration: none;
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: iranyekan;
+  font-size: clamp(12px, 1.2vw, 14px);
+  width: auto;
+  height: 40px;
+  padding: 0 14px;
+}
+.header-slider header .left a.vorood {
+  background-color: rgba(68, 68, 68, 0.4039215686);
+  width: 40px;
+  margin-left: 16px;
+  font-size: 13px;
+}
+.header-slider header .left a.vorood:hover {
+  background-color: rgba(128, 128, 128, 0.24);
+}
+.header-slider header .left a:not(.vorood) {
+  display: none;
+}
+.header-slider header .right {
+  display: none;
+}
+.header-slider header .logo-filimo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-right: auto;
+  width: auto;
+  min-height: 64px;
+  order: 1;
+}
+.header-slider header .logo-filimo svg {
+  width: 30px;
+}
+.header-slider header .logo-filimo a {
+  text-decoration: none;
+  color: white;
+  font-family: iranyekan;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.swiper-slide .slider-container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.swiper-slide .slider-container .logo-header {
+  direction: ltr;
+  position: absolute;
+  z-index: 3;
+  height: fit-content;
+  display: flex;
+  flex-flow: column nowrap;
+  top: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 8%;
+  width: 250px;
+  align-items: flex-end;
+  margin: 5px;
+  padding: 10px;
+}
+.swiper-slide .slider-container .logo-header .logo {
+  display: flex;
+  margin-bottom: 15px;
+  justify-content: center;
+  width: 100%;
+}
+.swiper-slide .slider-container .logo-header .logo img {
+  width: min(220px, 50%);
+}
+.swiper-slide .slider-container .logo-header .ekhtesasi {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  font-family: iranyekan;
+  gap: 10px;
+  color: white;
+  font-size: 13px;
+  justify-content: center;
+  height: 36px;
+}
+.swiper-slide .slider-container .logo-header .ekhtesasi svg {
+  width: 20px;
+}
+.swiper-slide .slider-container .logo-header .button {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+.swiper-slide .slider-container .logo-header .button a {
+  text-decoration: none;
+  font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  backdrop-filter: blur(20px);
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-family: iranyekan;
+}
+.swiper-slide .slider-container .logo-header .button-slide2 {
+  width: 100%;
+  box-sizing: border-box;
+  direction: rtl;
+  height: auto;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.swiper-slide .slider-container .logo-header .button-slide2 .a-slide2 {
+  text-decoration: none;
+  background-color: #df3737;
+  color: white;
+  padding: 0px 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: iranyekan;
+  font-size: clamp(12px, 1.1vw, 14px);
+  width: 90%;
+  height: 48px;
+  margin-top: 10px;
+  white-space: nowrap;
+}
+.swiper-slide .slider-container .logo-header .button-slide2 .a-slide2 svg {
+  width: 20px;
+  padding-left: 5px;
+  fill: white;
+}
+.swiper-slide .slider-container .logo-header .button-slide3 {
+  width: 100%;
+  box-sizing: border-box;
+  direction: rtl;
+  display: flex;
+  justify-content: center;
+  height: auto;
+}
+.swiper-slide .slider-container .logo-header .button-slide3 a {
+  text-decoration: none;
+  background-color: white;
+  color: black;
+  box-sizing: border-box;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: iranyekan;
+  font-size: 16px;
+  width: 100%;
+  max-width: 200px;
+  height: 50px;
+}
+.swiper-slide .slider-container .logo-header .button-slide3 a svg {
+  width: 20px;
+  padding-left: 10px;
+}
+.swiper-slide .slider-container .logo-header .text {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  font-family: iranyekan;
+  color: white;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  justify-content: center;
+  font-size: 14px;
+  white-space: nowrap;
+  text-align: center;
+  direction: rtl;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none;
+}
+
+.swiper-pagination {
+  --swiper-pagination-color:lightgray;
+  --swiper-pagination-bullet-inactive-color: gray;
+}
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+}
+
+#show,
+#close {
+  display: none;
+}
+
+#show:checked ~ .list {
+  right: 0;
+}
+
+#close:checked ~ .list {
+  right: -250px;
+}
+
+.cards {
+  width: 100%;
+  height: auto;
+  background-color: #151515;
+}
+.cards .vizhe-mobile {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+}
+.cards .vizhe-mobile .vizhe-mob-container {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.cards .vizhe-mobile .vizhe-mob-container .vizhe {
+  width: 50%;
+  height: 100%;
+  font-family: iranyekan;
+  font-size: 14px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.cards .vizhe-mobile .vizhe-mob-container .svg-mobile {
+  width: 20px;
+  fill: white;
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+.cards .swiper-card-mobile {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 90%;
+  height: auto;
+  min-height: 200px;
+  margin: 0 auto;
+}
+.cards .swiper-card-mobile .swiper {
+  width: 100%;
+  height: 100%;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide {
+  height: 100%;
+  width: 300px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide:hover .description {
+  opacity: 1;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description {
+  border-radius: 10px;
+  transition: 500ms;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: end;
+  align-items: start;
+  gap: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 50px 20px rgb(0, 0, 0);
+  opacity: 0;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .imdb {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  direction: ltr;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .imdb p {
+  border-radius: 20px;
+  color: white;
+  width: fit-content;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: rgba(18, 18, 18, 0.4588235294);
+  font-size: 12px;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .first {
+  width: 100%;
+  height: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .first p {
+  color: white;
+  font-size: 14px;
+  font-family: iranyekan;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .genre {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .genre p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  width: 70%;
+  height: 100%;
+  width: 70%;
+  gap: 5px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi p {
+  font-size: 14px;
+}
+.cards .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi svg {
+  width: 20px;
+}
+.cards .swiper-card-mobile .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.cards .cards-container {
+  display: none;
+}
+.cards .line-more {
+  display: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes headerBG {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: #151515;
+  }
+}
+@font-face {
+  font-family: iranyekan;
+  src: url(/public/fonts/IRANYekanWeb-Medium.eot), url(/public/fonts/IRANYekanWeb-Medium.ttf), url(/public/fonts/IRANYekanWeb-Medium.woff), url(/public/fonts/IRANYekanWeb-Medium.woff2);
+}
+.filter {
+  width: 100%;
+  height: 80px;
+  background-color: #151515;
+  overflow: hidden;
+  transition: 500ms;
+  padding-top: 15px;
+  box-sizing: border-box;
+}
+.filter .mobile-header {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+}
+.filter .mobile-header .head-container {
+  background-color: #303030;
+  width: 90%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  padding: 0px 10px;
+  box-sizing: border-box;
+  transition: 500ms;
+}
+.filter .mobile-header .head-container .text-mob {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.filter .mobile-header .head-container .text-mob p {
+  font-family: iranyekan;
+  color: white;
+  font-size: 14px;
+}
+.filter .mobile-header .head-container .svg-mob {
+  width: fit-content;
+  height: 100%;
+  display: flex;
+  justify-content: end;
+}
+.filter .mobile-header .head-container .svg-mob svg {
+  width: 25px;
+  fill: white;
+}
+.filter .options {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  height: 300px;
+  opacity: 0;
+  transition: 500ms;
+  width: 100%;
+}
+.filter .options .option-container {
+  padding: 10px;
+  box-sizing: border-box;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 15px;
+  width: 90%;
+  height: 100%;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  background-color: #272727;
+}
+.filter .options .option-container .child {
+  width: 48%;
+  height: 40px;
+  background-color: #272727;
+  display: flex;
+  padding: 0px 10px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  position: relative;
+  border: 1px solid rgba(211, 211, 211, 0.425);
+}
+.filter .options .option-container .child:hover {
+  border: 1px solid lightgray;
+}
+.filter .options .option-container .child.open-sub .submnu-filter {
+  opacity: 1;
+}
+.filter .options .option-container .child:last-child {
+  height: 50px;
+  background-color: #5d5d5d;
+}
+.filter .options .option-container .child:last-child .text {
+  width: 100%;
+  justify-content: start;
+}
+.filter .options .option-container .child:last-child .text p {
+  color: white;
+  font-family: iranyekan;
+  font-size: 14px;
+}
+.filter .options .option-container .child:last-child .svg {
+  display: none;
+}
+.filter .options .option-container .child .text {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+  white-space: nowrap;
+}
+.filter .options .option-container .child .text p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.filter .options .option-container .child .svg {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.filter .options .option-container .child .svg svg {
+  width: 20px;
+  fill: white;
+}
+.filter .options .option-container .child .submnu-filter {
+  width: fit-content;
+  min-width: 200px;
+  height: 200px;
+  background-color: #303030;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 500ms;
+  z-index: 2;
+}
+.filter .options .option-container .child .submnu-filter ul {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  list-style: none;
+  display: flex;
+  flex-flow: column wrap;
+}
+.filter .options .option-container .child .submnu-filter ul li {
+  width: fit-content;
+  padding: 5px 20px;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+.filter .options .option-container .child .submnu-filter ul li a {
+  text-decoration: none;
+  color: white;
+  font-family: iranyekan;
+  font-size: 12px;
+}
+.filter .options .option-container .child .submnu-filter ul li:hover {
+  background-color: #5d5d5d;
+}
+
+.filter.open .options {
+  opacity: 1;
+}
+
+.filter.open {
+  overflow: visible;
+  height: 370px;
+}
+
+.filter.open .head-container {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.sorkho-siyah {
+  width: 100%;
+  height: auto;
+  background-color: #151515;
+}
+.sorkho-siyah .title {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+}
+.sorkho-siyah .title p {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 90%;
+  height: 100%;
+  color: white;
+  font-family: iranyekan;
+  font-size: 14px;
+}
+.sorkho-siyah .image-conainers {
+  display: none;
+}
+.sorkho-siyah .swiper-card-mobile {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 90%;
+  height: auto;
+  min-height: 200px;
+  margin: 0 auto;
+}
+.sorkho-siyah .swiper-card-mobile .swiper {
+  width: 100%;
+  height: 100%;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide {
+  width: 300px;
+  height: 100%;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide:hover .description {
+  opacity: 1;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description {
+  border-radius: 10px;
+  transition: 500ms;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: end;
+  align-items: start;
+  gap: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 50px 20px rgb(0, 0, 0);
+  opacity: 0;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .imdb {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  direction: ltr;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .imdb p {
+  border-radius: 20px;
+  color: white;
+  width: fit-content;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: rgba(18, 18, 18, 0.4588235294);
+  font-size: 12px;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .first {
+  width: 100%;
+  height: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .first p {
+  color: white;
+  font-size: 14px;
+  font-family: iranyekan;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .genre {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .genre p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  width: 70%;
+  height: 100%;
+  width: 70%;
+  gap: 5px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi p {
+  font-size: 14px;
+}
+.sorkho-siyah .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi svg {
+  width: 20px;
+}
+.sorkho-siyah .swiper-card-mobile .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.comedy {
+  width: 100%;
+  height: 500px;
+  background-color: #151515;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comedy .slider-con {
+  width: 100%;
+  height: 100%;
+}
+.comedy .slider-con .vizhe-mobile {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+}
+.comedy .slider-con .vizhe-mobile .vizhe-mob-container {
+  padding: 20px 0px;
+  box-sizing: border-box;
+  width: 90%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #151515;
+}
+.comedy .slider-con .vizhe-mobile .vizhe-mob-container .vizhe {
+  width: 50%;
+  height: 100%;
+  font-family: iranyekan;
+  font-size: 14px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.comedy .slider-con .vizhe-mobile .vizhe-mob-container .svg-vizhe-des {
+  display: none;
+}
+.comedy .slider-con .vizhe-mobile .vizhe-mob-container .svg-mobile {
+  width: 20px;
+  fill: white;
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+.comedy .slider-con .swiper {
+  width: 100%;
+  height: auto;
+}
+.comedy .slider-con .swiper-slide {
+  width: 240px !important;
+  height: 380px;
+  text-align: center;
+  font-size: 18px;
+  background: #151515;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comedy .slider-con .swiper-slide .image-name-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  position: relative;
+  z-index: 2 !important;
+}
+.comedy .slider-con .swiper-slide .image-name-container:hover .description {
+  opacity: 1;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description {
+  transition: 500ms;
+  opacity: 0;
+  width: 100%;
+  height: 90%;
+  box-shadow: inset 0 0 50px 20px rgba(0, 0, 0, 0.8);
+  position: absolute;
+  z-index: 3 !important;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: end;
+  gap: 10px;
+  padding: 0px 10px;
+  box-sizing: border-box;
+  border-radius: 15px;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .imdb {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .imdb p {
+  font-family: iranyekan;
+  color: white;
+  font-size: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background-color: rgba(18, 18, 18, 0.4588235294);
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .first {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .first p {
+  font-family: iranyekan;
+  font-size: 14px;
+  color: white;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .genre {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .genre p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .logo-ekhtesasi {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .logo-ekhtesasi p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.comedy .slider-con .swiper-slide .image-name-container .description .logo-ekhtesasi svg {
+  width: 20px;
+}
+.comedy .slider-con .swiper-slide .image-name-container .image-com {
+  height: 90%;
+  width: 100%;
+}
+.comedy .slider-con .swiper-slide .image-name-container .image-com img {
+  border-radius: 15px;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.comedy .slider-con .swiper-slide .image-name-container .name-com {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #151515;
+  padding-right: 8px;
+  box-sizing: border-box;
+}
+.comedy .slider-con .swiper-slide .image-name-container .name-com p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+  position: absolute;
+  z-index: 999 !important;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  display: none !important;
+}
+
+.vizhe-mobile {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  background-color: #151515;
+}
+.vizhe-mobile .vizhe-mob-container {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.vizhe-mobile .vizhe-mob-container .vizhe {
+  width: 50%;
+  height: 100%;
+  font-family: iranyekan;
+  font-size: 14px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.vizhe-mobile .vizhe-mob-container .svg-vizhe-des {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  direction: ltr;
+  align-items: center;
+}
+.vizhe-mobile .vizhe-mob-container .svg-vizhe-des .more {
+  width: 13%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  justify-content: center;
+}
+.vizhe-mobile .vizhe-mob-container .svg-vizhe-des .more p {
+  color: goldenrod;
+  font-family: iranyekan;
+  font-size: 12px;
+}
+.vizhe-mobile .vizhe-mob-container .svg-vizhe-des .svg {
+  width: 3%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.vizhe-mobile .vizhe-mob-container .svg-vizhe-des .svg svg {
+  width: 18px;
+  fill: goldenrod;
+}
+
+.ekhtesasii {
+  width: 100%;
+  height: 200px;
+  background-color: #151515;
+  display: flex;
+  align-items: center;
+}
+.ekhtesasii .swiper-card-mobile {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 90%;
+  height: 100%;
+  margin: 0 auto;
+}
+.ekhtesasii .swiper-card-mobile .swiper {
+  width: 100%;
+  height: 100%;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide {
+  height: 100%;
+  width: 350px !important;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide:hover .description {
+  opacity: 1;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description {
+  border-radius: 10px;
+  transition: 500ms;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: end;
+  align-items: start;
+  gap: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 50px 20px rgb(0, 0, 0);
+  opacity: 0;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .imdb {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  direction: ltr;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .imdb p {
+  border-radius: 20px;
+  color: white;
+  width: fit-content;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: rgba(18, 18, 18, 0.4588235294);
+  font-size: 12px;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .first {
+  width: 100%;
+  height: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .first p {
+  color: white;
+  font-size: 14px;
+  font-family: iranyekan;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .genre {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .genre p {
+  font-family: iranyekan;
+  font-size: 12px;
+  color: white;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  width: 70%;
+  height: 100%;
+  width: 70%;
+  gap: 5px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi p {
+  font-size: 14px;
+}
+.ekhtesasii .swiper-card-mobile .swiper .swiper-slide .description .genre .logo-ekhtesasi svg {
+  width: 20px;
+}
+.ekhtesasii .swiper-card-mobile .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none;
+}
+
+footer {
+  display: none;
+}
+
+/*# sourceMappingURL=mobile.css.map */

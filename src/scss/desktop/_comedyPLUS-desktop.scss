@@ -1,0 +1,56 @@
+.comedy {
+    .slider-con {
+        width: 90%;
+        .vizhe-mobile {
+            height: 70px;
+            .vizhe-mob-container {
+                width: 100%;
+                .svg-vizhe-des{
+                    width: 50%;
+                    height: 100%;
+                    display: flex;
+                    direction: ltr;
+                    align-items: center;
+                    font-size: 14px;
+                    .more{
+                        width: 13%;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        white-space: nowrap;
+                        justify-content: center;
+                        p{
+                            color: goldenrod;
+                            font-family: iranyekan;
+                            font-size: 12px;
+
+                        }
+                    }
+                    .svg{
+                        width: 3%;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        svg{
+                            width: 18px;
+                            fill: goldenrod;
+                        }
+                    }
+                }
+    
+                .svg-mobile {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+.swiper-button-next,.swiper-button-prev{
+    display: flex !important;
+    background-color:#4d5558b0;
+    border-radius: 50%;
+    svg{
+        color: white;
+        width: 10PX;
+    }
+}

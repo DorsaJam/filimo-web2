@@ -1,0 +1,166 @@
+footer {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    background-color: #151515;
+    .conrainer {
+        background-image: url(/public/images/background-color-filimo-madrese/background.webp);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 90%;
+        height: 100%;
+        border-radius: 15px;
+        .head {
+            width: 100%;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+            gap: 20px;
+
+            svg {
+                width: 50px;
+            }
+
+            p {
+                color: white;
+                font-family: iranyekan;
+                font-size: 30px;
+            }
+
+        }
+
+        .second {
+            width: 100%;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            p {
+                color: white;
+                font-family: iranyekan;
+                font-size: 18px;
+            }
+
+        }
+
+        .items {
+            width: 100%;
+            height: 150px;
+
+            .fist-row,
+            .second-row {
+                height: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+
+                .child {
+                    width: 12%;
+                    min-width: 100px;
+                    height: 55px;
+                    border-radius: 10px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 5px;
+                    border: 1px solid rgba(128, 128, 128, 0.329);
+                    background-color: rgba(128, 128, 128, 0.315);
+                    transition: 500ms;
+                    &:hover{
+                        background-color: rgba(128, 128, 128, 0.192);
+                    }
+
+                    &:nth-of-type(1) {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .num {
+                        width: fit-content;
+                        height: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+
+                        span {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            width: 30px;
+                            height: 30px;
+                            box-sizing: border-box;
+                            border-radius: 50%;
+                            background-color: #2c57458e;
+                            color: white;
+                            font-size: 15px;
+                            font-family: iranyekan;
+                        }
+                    }
+
+                    p {
+                        color: white;
+                        font-family: iranyekan;
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+
+        .last {
+            width: 100%;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            .last-cont{
+                width: 90%;
+                height: 100%;
+                display: flex;
+                gap: 5px;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+                &::before
+                {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    width: 100%;
+                    height: 1px;
+                    background: linear-gradient(90deg, transparent,lightgray,transparent);
+                
+                }
+                }
+                .aval,.dovom,.sevom,.charom{
+                    width: 17%;
+                    min-width: 200px;
+                    height: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 5px;
+
+                    img{
+                        width: 40px;
+                        object-fit: cover;
+                    }
+                    p{
+                        font-family: iranyekan;
+                        font-size: 13px;
+                        color: white;
+                        white-space: nowrap;
+                    }
+
+                }
+            }
+        }
+    }

@@ -1,0 +1,200 @@
+
+.comedy {
+    width: 100%;
+    height: 500px;
+    background-color: #151515;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .slider-con {
+        width: 100%;
+        height: 100%;
+        .vizhe-mobile {
+            width: 100%;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            .vizhe-mob-container {
+                padding: 20px 0px;
+                box-sizing: border-box;
+                width: 90%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                background-color: #151515;
+    
+                .vizhe {
+                    width: 50%;
+                    height: 100%;
+                    font-family: iranyekan;
+                    font-size: 14px;
+                    color: white;
+                    display: flex;
+                    align-items: center;
+                }
+                .svg-vizhe-des{
+                    display: none;
+                }
+    
+                .svg-mobile {
+                    width: 20px;
+                    fill: white;
+                    display: flex;
+                    align-items: center;
+                    margin-right: auto;
+                }
+            }
+        }
+        .swiper {
+            width: 100%;
+            height: auto;
+        }
+        .swiper-slide {
+            width: 240px !important;
+            height: 380px;
+            text-align: center;
+            font-size: 18px;
+            background: #151515;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+            .image-name-container {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-flow: column nowrap;
+                position: relative;
+                z-index: 2 !important;
+
+
+                &:hover {
+                    .description {
+                        opacity: 1;
+                    }
+                }
+
+                .description {
+                    transition: 500ms;
+                    opacity: 0;
+                    width: 100%;
+                    height: 90%;
+                    box-shadow: inset 0 0 50px 20px rgba(0, 0, 0, 0.8);
+                    position: absolute;
+                    z-index: 3 !important;
+                    top: 0;
+                    left: 0;
+                    display: flex;
+                    flex-flow: column nowrap;
+                    justify-content: end;
+                    gap: 10px;
+                    padding: 0px 10px;
+                    box-sizing: border-box;
+                    border-radius: 15px;
+
+                    .imdb {
+                        width: 100%;
+                        height: 30px;
+                        display: flex;
+                        justify-content: start;
+                        align-items: center;
+
+                        p {
+                            font-family: iranyekan;
+                            color: white;
+                            font-size: 10px;
+                            padding: 10px;
+                            box-sizing: border-box;
+                            border-radius: 12px;
+                            background-color: #12121275;
+                        }
+
+                    }
+
+                    .first {
+                        width: 100%;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+
+                        p {
+                            font-family: iranyekan;
+                            font-size: 14px;
+                            color: white;
+                        }
+                    }
+
+                    .genre {
+                        width: 100%;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+
+                        p {
+                            font-family: iranyekan;
+                            font-size: 12px;
+                            color: white;
+                        }
+                    }
+
+                    .logo-ekhtesasi {
+                        width: 100%;
+                        height: 30px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 10px;
+
+                        p {
+                            font-family: iranyekan;
+                            font-size: 12px;
+                            color: white;
+                        }
+
+                        svg {
+                            width: 20px;
+                        }
+                    }
+
+                }
+
+                .image-com {
+                    height: 90%;
+                    width: 100%;
+                    
+                    img {
+                        border-radius: 15px;
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+
+                }
+
+                .name-com {
+                    height: 10%;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    background-color: #151515;
+                    padding-right: 8px;
+                    box-sizing: border-box;
+
+                    p {
+                        font-family: iranyekan;
+                        font-size: 12px;
+                        color: white;
+                        position: absolute;
+                        z-index: 999 !important;
+                    }
+                }
+            }
+        }
+
+    }
+}
+.swiper-button-next, .swiper-button-prev{
+    display: none !important;
+}
