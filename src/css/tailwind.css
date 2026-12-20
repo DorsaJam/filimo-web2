@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .test-margin {
+        margin: 0 auto !important;
+    }
+
+    .margin-second {
+        margin: 0 80px !important;
+    }
+
+    .margin-child {
+        margin-left: 5px;
+
+    }
+}
+
+@theme {
+    --font-iran: "iranyekan", sans-serif;
+}
+
+@theme {
+    --animate-slide1: slide1 9s steps(1) infinite;
+    --animate-slide2: slide2 9s steps(1) infinite;
+
+    @keyframes slide1 {
+
+        0%,
+        33.33% {
+            opacity: 1;
+        }
+
+        33.34%,
+        100% {
+            opacity: 0;
+        }
+    }
+
+    @keyframes slide2 {
+
+        0%,
+        33.33% {
+            opacity: 0;
+        }
+
+        33.34%,
+        100% {
+            opacity: 1;
+        }
+    }
+}
+
+@keyframes show {
+
+    0%,
+    100% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    20%,
+    80% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.word {
+    display: inline-block;
+    opacity: 0;
+    animation: show 7s ease infinite;
+}
+
+.main-chera-motefavet {
+    background-image: url(/public/images/tailwind-madrese-photos/daneshjooha/bg-asemun.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.about {
+     background-image: url(/public/images/tailwind-madrese-photos/abou/bgg-about.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

@@ -4,11 +4,13 @@
     display: flex;
     justify-content: center;
     background-color: #151515;
+
     .vizhe-mob-container {
         width: 90%;
         height: 100%;
         display: flex;
         align-items: center;
+
         .vizhe {
             width: 50%;
             height: 100%;
@@ -19,48 +21,27 @@
             align-items: center;
         }
         .svg-vizhe-des {
-            width: 50%;
-            height: 100%;
-            display: flex;
-            direction: ltr;
-            align-items: center;
-
-            .more {
-                width: 13%;
-                height: 100%;
-                display: flex;
-                align-items: center;
-                white-space: nowrap;
-                justify-content: center;
-
-                p {
-                    color: goldenrod;
-                    font-family: iranyekan;
-                    font-size: 12px;
-
-                }
-            }
-
-            .svg {
-                width: 3%;
-                height: 100%;
-                display: flex;
-                align-items: center;
-
-                svg {
-                    width: 18px;
-                    fill: goldenrod;
-                }
+            display: none;
             }
         }
+
+        .svg-mobile {
+            width: 20px;
+            fill: white;
+            display: flex;
+            align-items: center;
+            margin-right: auto;
+        }
     }
-}
+
+
 .ekhtesasii {
     width: 100%;
     height: 200px;
     background-color: #151515;
     display: flex;
     align-items: center;
+
     .swiper-card-mobile {
         display: flex;
         justify-content: start;
@@ -68,6 +49,7 @@
         width: 90%;
         height: 100%;
         margin: 0 auto;
+
         .swiper {
             width: 100%;
             height: 100%;
