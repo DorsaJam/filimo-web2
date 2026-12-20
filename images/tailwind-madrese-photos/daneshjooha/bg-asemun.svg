@@ -1,0 +1,27 @@
+<svg width="1440" height="637" viewBox="0 0 1440 637" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_212" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="637">
+<rect id="Rectangle 8365" width="1440" height="637" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_212)">
+<g id="Filimo-School-Logomark-Green" filter="url(#filter0_f_0_212)">
+<path d="M1287 277.326L403.042 -532.699L453.211 -595.444L1372.85 307.693L857.686 925.342L-319.488 330.974L40.7903 -101.567L1111.82 486.882L1136.63 457.138L92.3157 -163.343L143.841 -225.119L1161.44 427.394L1186.24 397.65L195.321 -286.84L246.846 -348.615L1211.05 367.906L1235.82 338.217L298.372 -410.391L350.082 -472.035L1260.62 308.473L1287 277.326Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_212)" fill-opacity="0.6"/>
+</g>
+<path id="Star 6" d="M252.739 131.032L251.719 142.657L258.358 149.658L248.738 150.403L241.702 159.713L242.722 148.088L236.083 141.087L245.703 140.342L252.739 131.032Z" fill="white"/>
+<path id="Star 8" d="M559.146 250.423L571.517 263.903L586.896 263.584L577.245 275.562L580.353 293.591L567.982 280.112L552.603 280.431L562.255 268.453L559.146 250.423Z" fill="#4E7BEC"/>
+<path id="Star 10" d="M872.775 261.392L870.369 272.726L875.832 280.204L866.572 280.073L858.718 288.591L861.124 277.257L855.661 269.779L864.921 269.911L872.775 261.392Z" fill="#4E7BEC"/>
+<path id="Star 9" d="M1163.11 95.06L1162.39 103.698L1166.89 108.549L1160.35 109.566L1155.56 116.786L1156.27 108.148L1151.77 103.298L1158.31 102.28L1163.11 95.06Z" fill="#4E7BEC" fill-opacity="0.25"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_212" x="-369.488" y="-645.444" width="1792.34" height="1620.79" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="25" result="effect1_foregroundBlur_0_212"/>
+</filter>
+<linearGradient id="paint0_linear_0_212" x1="-10.0005" y1="-95.4998" x2="505.499" y2="625.435" gradientUnits="userSpaceOnUse">
+<stop stop-color="#008CFF"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
